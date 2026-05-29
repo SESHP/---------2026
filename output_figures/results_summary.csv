@@ -1,0 +1,16 @@
+Method,Classifier,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Avg Precision,Train Time
+Baseline (без аугм.),Logistic Regression,0.9904,0.9292,0.8750,0.9013,0.9965,0.9625,0.0196
+Baseline (без аугм.),Random Forest,0.9950,1.0000,0.9000,0.9474,0.9997,0.9948,0.2024
+Baseline (без аугм.),Gradient Boosting,0.9908,0.9537,0.8583,0.9035,0.9831,0.8659,1.9854
+SMOTE,Logistic Regression,0.9854,0.8195,0.9083,0.8617,0.9955,0.9543,0.0250
+SMOTE,Random Forest,0.9971,0.9829,0.9583,0.9705,0.9996,0.9878,0.3166
+SMOTE,Gradient Boosting,0.9954,0.9291,0.9833,0.9555,0.9998,0.9973,4.0651
+Borderline-SMOTE,Logistic Regression,0.9883,0.8833,0.8833,0.8833,0.9974,0.9630,0.0235
+Borderline-SMOTE,Random Forest,0.9938,0.9907,0.8833,0.9339,0.9998,0.9953,0.3347
+Borderline-SMOTE,Gradient Boosting,0.9938,0.9134,0.9667,0.9393,0.9994,0.9902,3.6901
+GAN,Logistic Regression,0.9654,0.6121,0.8417,0.7088,0.9577,0.8469,0.0187
+GAN,Random Forest,0.9950,1.0000,0.9000,0.9474,1.0000,0.9990,0.2810
+GAN,Gradient Boosting,0.9954,0.9739,0.9333,0.9532,0.9996,0.9925,3.6853
+GMM,Logistic Regression,0.9808,0.7342,0.9667,0.8345,0.9979,0.9690,0.0211
+GMM,Random Forest,0.9988,0.9756,1.0000,0.9877,0.9999,0.9988,0.2926
+GMM,Gradient Boosting,0.9967,0.9444,0.9917,0.9675,0.9999,0.9974,3.7344
